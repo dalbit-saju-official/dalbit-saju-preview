@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2027 정미(丁未)년 내 띠 미리보기 · 달빛도령</title>
+<meta name="description" content="생년과 이름만 넣으면 2027 정미(丁未)년, 양(未)의 해에 내 띠가 서는 자리를 먼저 읽어드려요. 달빛도령 2027 신년운세.">
+<meta name="theme-color" content="#0B1224">
+<meta property="og:title" content="2027 정미(丁未)년 내 띠 미리보기 · 달빛도령">
+<meta property="og:description" content="생년과 이름만 넣으면, 양(未)의 해에 내 띠가 서는 자리가 바로 열려요.">
+<style>
+  :root{
+    --bg:#0B1224;
+    --bg-deep:#070D1C;
+    --card:#111B35;
+    --card-2:#0D162B;
+    --ink:#070D1C;
+    --gold:#D4B475;
+    --gold-soft:#EAD6A8;
+    --gold-deep:#A8853F;
+    --ivory:#F5EFE2;
+    --ivory-dim:#D8D1C2;
+    --muted:#A3AEC2;
+    --line:rgba(212,180,117,.28);
+    --line-soft:rgba(212,180,117,.14);
+    --field:rgba(7,13,28,.72);
+    --field-line:rgba(212,180,117,.30);
+    --danger:#F0A8A0;
+    --display:'Noto Serif CJK KR','Noto Serif KR','AppleMyungjo','Nanum Myeongjo','Batang',serif;
+    --body:'Pretendard','Noto Sans CJK KR',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100.0%; scroll-behavior:smooth}
+  body{
+    margin:0;
+    min-height:100vh;
+    color:var(--ivory);
+    font-family:var(--body);
+    font-size:16px;
+    line-height:1.68;
+    word-break:keep-all;
+    overflow-wrap:anywhere;
+    overflow-x:hidden;
+    background-color:#070D1C;
+    background-image:
+      radial-gradient(560px 340px at 50% 0px, rgba(212,180,117,.20), transparent 68%),
+      radial-gradient(420px 320px at 96% 240px, rgba(120,150,220,.10), transparent 70%),
+      linear-gradient(180deg, #0B1224 0%, #0A1122 42%, #070D1C 100.0%);
+    background-repeat:no-repeat;
+  }
+  body::before{
+    content:"";
+    position:fixed; inset:0; z-index:0; pointer-events:none;
+    background-image:
+      radial-gradient(1px 1px at 12% 8%, rgba(245,239,226,.55), transparent 100.0%),
+      radial-gradient(1px 1px at 78% 5%, rgba(245,239,226,.45), transparent 100.0%),
+      radial-gradient(1.2px 1.2px at 42% 15%, rgba(234,214,168,.55), transparent 100.0%),
+      radial-gradient(1px 1px at 90% 22%, rgba(245,239,226,.35), transparent 100.0%),
+      radial-gradient(1px 1px at 6% 30%, rgba(245,239,226,.30), transparent 100.0%),
+      radial-gradient(1px 1px at 64% 34%, rgba(245,239,226,.28), transparent 100.0%),
+      radial-gradient(1px 1px at 26% 46%, rgba(234,214,168,.22), transparent 100.0%),
+      radial-gradient(1px 1px at 86% 56%, rgba(245,239,226,.20), transparent 100.0%);
+    background-repeat:no-repeat;
+    opacity:.9;
+  }
+  .wrap{
+    position:relative; z-index:1;
+    width:100.0%; max-width:460px; margin:0 auto;
+    padding:16px 20px 44px;
+  }
+  @media (min-width:520px){
+    .wrap{padding-top:32px}
+  }
+  .show{display:block !important}
+  [hidden]{display:none !important}
+
+  /* ---------- 상단 바 ---------- */
+  .topbar{
+    display:flex; align-items:center; justify-content:space-between; gap:10px;
+    padding:2px 0 10px;
+  }
+  .brand{
+    display:inline-flex; align-items:center; gap:7px;
+    font-family:var(--display); font-weight:700; font-size:16.5px;
+    letter-spacing:.05em; color:var(--gold-soft); text-decoration:none;
+  }
+  .brand .mark{font-size:15px; line-height:1}
+  .year-pill{
+    font-size:11.5px; letter-spacing:.05em; color:var(--muted);
+    border:1px solid var(--line); border-radius:999px; padding:5px 11px;
+    white-space:nowrap; background:rgba(7,13,28,.35);
+  }
+
+  /* ---------- 히어로 ---------- */
+  .hero{position:relative; padding:8px 0 2px}
+  .hero > *:not(.moon){position:relative; z-index:1}
+  .moon{
+    position:absolute; top:8px; right:-18px; width:112px; height:112px; z-index:0;
+    border-radius:50%;
+    background:radial-gradient(circle at 36% 34%, #FBF0D2 0%, #E7CE95 34%, #C9A55E 66%, #8C6B33 100.0%);
+    box-shadow:0 0 70px 16px rgba(212,180,117,.28), 0 0 130px 40px rgba(212,180,117,.10);
+    opacity:.92; pointer-events:none;
+  }
+  .moon::after{
+    content:""; position:absolute; width:100.0%; height:100.0%; border-radius:50%;
+    background:#0B1224; left:-28px; top:-12px;
+  }
+  .eyebrow{
+    margin:0 0 10px;
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:11.5px; font-weight:600; letter-spacing:.18em; color:var(--gold);
+    text-transform:uppercase;
+  }
+  .eyebrow::before{content:""; width:22px; height:1px; background:var(--gold); opacity:.7}
+  h1{
+    margin:0;
+    font-family:var(--display); font-weight:700;
+    font-size:clamp(30px, 8.6vw, 40px);
+    line-height:1.30; letter-spacing:-.015em;
+    color:var(--ivory);
+  }
+  h1 em{font-style:normal; color:var(--gold-soft)}
+  .lede{
+    position:relative; margin:12px 0 0; max-width:320px;
+    color:var(--ivory-dim); font-size:14.5px; line-height:1.7;
+  }
+  .lede b{color:var(--gold-soft); font-weight:600}
+
+  /* ---------- 입력 패널 ---------- */
+  .panel{
+    margin-top:16px; padding:18px 18px 16px;
+    border:1px solid var(--line); border-radius:24px;
+    background:linear-gradient(180deg, rgba(20,32,62,.94), rgba(12,20,40,.96));
+    box-shadow:0 26px 50px -30px rgba(0,0,0,.8), inset 0 1px 0 rgba(245,239,226,.04);
+  }
+  .panel-kicker{
+    margin:0 0 4px; font-size:11.5px; font-weight:600; letter-spacing:.16em; color:var(--gold);
+  }
+  .panel-title{
+    margin:0 0 12px; font-family:var(--display); font-weight:700; font-size:20.5px; color:var(--ivory);
+    letter-spacing:-.01em;
+  }
+  .field{margin:0 0 12px}
+  .label{
+    display:flex; align-items:baseline; gap:7px; margin:0 0 8px;
+    font-size:13.5px; font-weight:700; letter-spacing:.02em; color:var(--gold-soft);
+  }
+  .label small{font-size:12px; font-weight:500; color:var(--muted); letter-spacing:0}
+  .input{
+    width:100.0%; height:52px; padding:0 15px;
+    font-family:var(--body); font-size:17px; font-weight:600; color:var(--ivory);
+    background:var(--field); border:1px solid var(--field-line); border-radius:14px;
+    outline:none; appearance:none; -webkit-appearance:none;
+    transition:border-color .18s ease, box-shadow .18s ease;
+  }
+  .input::placeholder{color:#6D7A92; font-weight:400}
+  .input:focus{border-color:var(--gold); box-shadow:0 0 0 3px rgba(212,180,117,.16)}
+  .zodiac-live{
+    margin:9px 2px 0; min-height:22px;
+    display:flex; align-items:center; gap:7px;
+    font-size:13.5px; color:var(--muted);
+  }
+  .zodiac-live .dot{width:6px; height:6px; border-radius:50%; background:var(--gold); flex:none; opacity:.9}
+  .zodiac-live b{color:var(--gold-soft); font-weight:700}
+  .check{
+    display:flex; align-items:flex-start; gap:9px; margin:2px 0 11px;
+    font-size:13px; color:var(--muted); line-height:1.55; cursor:pointer; user-select:none;
+  }
+  .check input{
+    width:18px; height:18px; margin:2px 0 0; flex:none;
+    accent-color:var(--gold);
+  }
+  .check b{color:var(--ivory-dim); font-weight:600}
+  .btn-main{
+    display:flex; align-items:center; justify-content:center; gap:8px;
+    width:100.0%; min-height:56px; padding:0 18px;
+    font-family:var(--body); font-size:17px; font-weight:800; letter-spacing:.01em;
+    color:#1B1405; cursor:pointer;
+    background:linear-gradient(180deg, #F0DDB2 0%, #D4B475 58%, #BA954E 100.0%);
+    border:0; border-radius:16px;
+    box-shadow:0 16px 34px -16px rgba(212,180,117,.7), inset 0 1px 0 rgba(255,255,255,.35);
+    transition:transform .12s ease, filter .2s ease;
+  }
+  .btn-main:hover{filter:brightness(1.04)}
+  .btn-main:active{transform:translateY(1px)}
+  .btn-main:focus-visible, .cta:focus-visible, .btn-ghost:focus-visible, .input:focus-visible{
+    outline:2px solid var(--gold-soft); outline-offset:3px;
+  }
+  .form-note{
+    margin:11px 2px 0; font-size:12px; line-height:1.6; color:#8C97AC; text-align:center;
+  }
+  .error{
+    margin:12px 2px 0; padding:10px 12px;
+    font-size:13.5px; font-weight:600; color:var(--danger);
+    border:1px solid rgba(240,168,160,.35); border-radius:12px;
+    background:rgba(240,168,160,.08);
+  }
+
+  /* ---------- 결과 ---------- */
+  #result{padding-top:4px}
+  .res-head{padding:6px 0 18px}
+  .res-kicker{
+    margin:0 0 10px; display:inline-flex; align-items:center; gap:8px;
+    font-size:11.5px; font-weight:700; letter-spacing:.16em; color:var(--gold);
+  }
+  .res-kicker::before{content:""; width:22px; height:1px; background:var(--gold); opacity:.7}
+  .res-title{
+    margin:0; font-family:var(--display); font-weight:700;
+    font-size:26px; line-height:1.36; letter-spacing:-.015em; color:var(--ivory);
+  }
+  .res-title em{font-style:normal; color:var(--gold-soft)}
+  .pills{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
+  .pill{
+    display:inline-flex; align-items:center; gap:6px;
+    padding:6px 12px; border-radius:999px;
+    font-size:12.5px; font-weight:600; letter-spacing:.01em;
+    color:var(--gold-soft); border:1px solid var(--line); background:rgba(212,180,117,.07);
+  }
+  .pill.plain{color:var(--ivory-dim); border-color:rgba(245,239,226,.18); background:rgba(245,239,226,.04)}
+
+  .card{
+    position:relative; margin:0 0 14px; padding:21px 18px 20px;
+    border:1px solid var(--line); border-radius:22px;
+    background:linear-gradient(180deg, rgba(22,34,64,.92), rgba(12,20,40,.96));
+    box-shadow:0 22px 44px -30px rgba(0,0,0,.75), inset 0 1px 0 rgba(245,239,226,.035);
+  }
+  .card-no{
+    display:inline-block; margin:0 0 12px;
+    font-family:var(--display); font-size:12px; font-weight:700; letter-spacing:.14em; color:var(--gold);
+    border-bottom:1px solid var(--line); padding-bottom:6px;
+  }
+  .card h2, .card h3{
+    margin:0; font-family:var(--display); font-weight:700; color:var(--ivory);
+  }
+  .card h2{font-size:17.5px; letter-spacing:.01em; color:var(--gold-soft)}
+  .card h3{font-size:18px; line-height:1.45}
+  .card p{margin:0}
+
+  .fortune-line{
+    font-family:var(--display); font-weight:700;
+    font-size:22px; line-height:1.56; letter-spacing:-.01em; color:var(--ivory);
+  }
+  .fortune-line b{color:var(--gold-soft); font-weight:700}
+  .fortune-desc{
+    margin-top:14px !important; font-size:14.5px; line-height:1.85; color:var(--ivory-dim);
+  }
+
+  .kw-list{margin:14px 0 0; padding:0; list-style:none}
+  .kw-item{
+    display:flex; align-items:flex-start; gap:13px;
+    padding:13px 0; border-top:1px solid rgba(212,180,117,.15);
+  }
+  .kw-item:first-child{border-top:0; padding-top:4px}
+  .kw-no{
+    flex:none; width:30px; padding-top:1px;
+    font-family:var(--display); font-size:13px; font-weight:700; font-style:italic; color:var(--gold);
+    letter-spacing:.04em;
+  }
+  .kw-body strong{
+    display:block; font-size:16.5px; font-weight:800; color:var(--ivory); letter-spacing:-.01em;
+  }
+  .kw-body span{display:block; margin-top:1px; font-size:13.5px; color:var(--muted); line-height:1.6}
+
+  .reversal{
+    position:relative; padding:22px 18px 22px 20px;
+    border:1px solid rgba(212,180,117,.34); border-left:3px solid var(--gold);
+    border-radius:6px 22px 22px 6px;
+    background:
+      linear-gradient(135deg, rgba(212,180,117,.12), rgba(212,180,117,.03) 42%, rgba(12,20,40,.0) 100.0%),
+      rgba(15,24,46,.72);
+  }
+  .reversal .flag{
+    display:inline-flex; align-items:center; gap:7px; margin:0 0 10px;
+    font-size:11.5px; font-weight:700; letter-spacing:.14em; color:var(--gold);
+  }
+  .reversal h3{
+    margin:0 0 12px; font-family:var(--display); font-weight:700;
+    font-size:20.5px; line-height:1.42; letter-spacing:-.01em; color:var(--gold-soft);
+  }
+  .reversal p{font-size:14.5px; line-height:1.88; color:var(--ivory-dim)}
+  .reversal p + p{margin-top:10px}
+  .reversal b{color:var(--ivory); font-weight:700}
+  .reversal .hanja-note{color:var(--muted); font-size:13.5px}
+
+  /* ---------- 잠금 구간 ---------- */
+  .lock-intro{padding:26px 4px 12px}
+  .lock-intro .res-kicker{margin-bottom:8px}
+  .lock-intro h2{
+    margin:0; font-family:var(--display); font-weight:700; font-size:21px; line-height:1.42;
+    color:var(--ivory); letter-spacing:-.01em;
+  }
+  .lock-intro p{margin:8px 0 0; font-size:13.5px; color:var(--muted); line-height:1.7}
+
+  .lockcard{
+    position:relative; margin:0 0 12px; padding:17px 16px 15px;
+    border:1px solid var(--line); border-radius:20px;
+    background:linear-gradient(180deg, rgba(19,30,58,.9), rgba(11,18,36,.96));
+    overflow:hidden;
+  }
+  .lock-head{display:flex; align-items:flex-start; gap:9px}
+  .lock-ico{flex:none; font-size:15px; line-height:1.5; filter:saturate(.85) drop-shadow(0 0 6px rgba(212,180,117,.4))}
+  .lock-head h3{
+    flex:1; margin:0; font-size:15.5px; font-weight:800; line-height:1.5; color:var(--ivory);
+    letter-spacing:-.005em;
+  }
+  .lock-chip{
+    flex:none; margin-top:1px; padding:2px 8px; border-radius:999px;
+    font-size:11px; font-weight:700; letter-spacing:.06em; color:var(--gold);
+    border:1px solid var(--line); background:rgba(212,180,117,.08); white-space:nowrap;
+  }
+  .blur-body{
+    position:relative; margin-top:12px;
+    filter:blur(4.2px); opacity:.72; user-select:none; -webkit-user-select:none; pointer-events:none;
+    -webkit-mask-image:linear-gradient(180deg, #000 55%, transparent 100.0%);
+            mask-image:linear-gradient(180deg, #000 55%, transparent 100.0%);
+  }
+  .blur-body p{margin:0; font-size:13px; line-height:1.78; color:var(--ivory-dim)}
+  .blur-body p + p{margin-top:4px}
+  .months{
+    display:grid; grid-template-columns:repeat(6, 1fr); gap:5px;
+  }
+  .month{
+    border:1px solid rgba(212,180,117,.20); border-radius:8px;
+    padding:5px 0 6px; text-align:center;
+    font-size:11px; font-weight:700; color:var(--gold-soft);
+    background:rgba(7,13,28,.5);
+  }
+  .month i{
+    display:block; height:4px; margin:4px 6px 0; border-radius:2px;
+    background:rgba(212,180,117,.55);
+  }
+  .month.alt i{background:rgba(163,174,194,.5)}
+  .lock-foot{
+    display:flex; align-items:center; justify-content:flex-end; gap:6px;
+    margin-top:8px; font-size:11.5px; color:var(--gold); opacity:.9;
+  }
+  .lock-foot::before{content:""; flex:1; height:1px; background:linear-gradient(90deg, transparent, rgba(212,180,117,.28))}
+
+  /* ---------- CTA ---------- */
+  .cta-wrap{padding:20px 0 6px}
+  .cta{
+    display:flex; align-items:center; justify-content:center; gap:8px;
+    width:100.0%; min-height:60px; padding:0 16px;
+    font-family:var(--body); font-size:17.5px; font-weight:800; letter-spacing:-.005em;
+    color:#1B1405; text-decoration:none; text-align:center;
+    background:linear-gradient(180deg, #F2E0B8 0%, #D4B475 56%, #B8924B 100.0%);
+    border-radius:17px;
+    box-shadow:0 18px 40px -16px rgba(212,180,117,.75), inset 0 1px 0 rgba(255,255,255,.4);
+    transition:transform .12s ease, filter .2s ease;
+  }
+  .cta span.arrow{font-size:18px; line-height:1; transform:translateY(1px)}
+  .cta:hover{filter:brightness(1.04)}
+  .cta:active{transform:translateY(1px)}
+  .cta-meta{
+    margin:11px 0 0; text-align:center; font-size:12.5px; letter-spacing:.02em; color:var(--gold-soft);
+  }
+  .cta-meta i{font-style:normal; opacity:.5; margin:0 5px}
+  .cta-note{margin:9px 4px 0; text-align:center; font-size:12.5px; line-height:1.7; color:var(--muted)}
+  .btn-ghost{
+    display:block; margin:18px auto 0; padding:9px 16px;
+    font-family:var(--body); font-size:13.5px; font-weight:600; color:var(--ivory-dim);
+    background:transparent; border:1px solid rgba(245,239,226,.2); border-radius:999px; cursor:pointer;
+  }
+  .btn-ghost:hover{border-color:var(--line); color:var(--gold-soft)}
+
+  .disclaimer{
+    margin:26px 2px 0; padding-top:16px; border-top:1px solid rgba(212,180,117,.16);
+    font-size:12px; line-height:1.7; color:#8D97AA; text-align:center;
+  }
+  .foot{
+    margin:16px 0 0; text-align:center; font-size:12px; color:#7C879B; letter-spacing:.02em;
+  }
+  .foot b{color:var(--gold-soft); font-weight:600; font-family:var(--display); letter-spacing:.04em}
+
+  /* ---------- 등장 애니메이션 ---------- */
+  @keyframes rise{
+    from{opacity:0; transform:translateY(14px)}
+    to{opacity:1; transform:translateY(0)}
+  }
+  #result .anim{animation:rise .5s cubic-bezier(.2,.7,.2,1) both; animation-delay:calc(var(--d,0) * 70ms)}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    #result .anim{animation:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="topbar">
+    <span class="brand"><span class="mark" aria-hidden="true">🌙</span>달빛도령</span>
+    <span class="year-pill">2027 정미(丁未)년</span>
+  </header>
+
+  <!-- ============ 히어로 + 입력 ============ -->
+  <div id="intro">
+    <section class="hero">
+      <div class="moon" aria-hidden="true"></div>
+      <p class="eyebrow">2027 신년운세 · 띠별 앞부분</p>
+      <h1>2027년,<br>내 띠는 <em>어느 자리</em>에<br>설까요?</h1>
+      <p class="lede">생년과 이름만 넣으면, <b>양(未)의 해</b>에 내 띠가 서는 자리와 2027년의 결을 먼저 읽어드려요.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="formTitle">
+      <p class="panel-kicker">내 띠 확인하고 시작하기</p>
+      <h2 class="panel-title" id="formTitle">생년을 넣어 주세요</h2>
+
+      <form id="birthForm" novalidate>
+        <div class="field">
+          <label class="label" for="birthYear">출생연도 <small>양력 4자리</small></label>
+          <input class="input" id="birthYear" name="birthYear" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="bday-year" placeholder="예: 1990" aria-describedby="zodiacLive formError">
+          <p class="zodiac-live" id="zodiacLive" aria-live="polite"><span class="dot" aria-hidden="true"></span><span>출생연도를 넣으면 띠가 자동으로 계산돼요.</span></p>
+        </div>
+
+        <label class="check" for="beforeIpchun">
+          <input type="checkbox" id="beforeIpchun">
+          <span><b>입춘(2월 4일 무렵) 전에 태어났어요</b> — 체크하면 전년도 띠로 계산해요.</span>
+        </label>
+
+        <div class="field">
+          <label class="label" for="nickname">이름 또는 닉네임 <small>선택</small></label>
+          <input class="input" id="nickname" name="nickname" type="text" maxlength="12" autocomplete="nickname" placeholder="예: 소진">
+        </div>
+
+        <p class="error" id="formError" role="alert" hidden></p>
+
+        <button class="btn-main" type="submit">내 2027 미리보기 열기 <span aria-hidden="true">→</span></button>
+        <p class="form-note">입력하신 생년과 이름은 이 화면에서만 쓰이고, 어디에도 저장·전송되지 않아요.</p>
+      </form>
+    </section>
+  </div>
+
+  <!-- ============ 결과 ============ -->
+  <section id="result" aria-live="polite" hidden>
+
+    <div class="res-head anim" style="--d:0">
+      <p class="res-kicker">2027 정미(丁未)년 · 앞부분</p>
+      <h2 class="res-title" id="resTitle"></h2>
+      <div class="pills">
+        <span class="pill plain" id="pillYear"></span>
+        <span class="pill" id="pillRel"></span>
+      </div>
+    </div>
+
+    <!-- 1. 한 줄 총운 -->
+    <article class="card anim" style="--d:1">
+      <span class="card-no">한 줄 총운</span>
+      <p class="fortune-line" id="fortuneLine"></p>
+      <p class="fortune-desc" id="fortuneDesc"></p>
+    </article>
+
+    <!-- 2. 핵심 키워드 3 -->
+    <article class="card anim" style="--d:2">
+      <span class="card-no">올해의 핵심 키워드 3</span>
+      <ul class="kw-list" id="kwList"></ul>
+    </article>
+
+    <!-- 3. 반전 -->
+    <article class="reversal anim" style="--d:3">
+      <p class="flag">그런데, 잠깐</p>
+      <h3>그런데 진짜 중요한 건 따로 있어요.</h3>
+      <p>지금 보신 건 태어난 해 하나, <b>여덟 글자 중 년지(年支) 한 글자</b>로 본 앞부분이에요. 같은 띠라도 태어난 달·날·시간에 따라, 그리고 지금 지나가는 <b>대운(大運)</b>에 따라 2027년의 결은 완전히 달라져요.</p>
+      <p>특히 2027 정미(丁未)년은 <b>丁(정화)</b>이 내 <b>일간(日干)</b>에 어떤 <b>십성(十星)</b>으로 들어오느냐가 한 해의 진짜 방향을 정해요. 같은 축미충(丑未沖)이라도 누군가에게는 이사·이직의 문이 열리고, 누군가에게는 관계를 정리하는 달이 돼요.</p>
+      <p class="hanja-note">그래서 아래 네 가지는 생년 하나만으로는 풀 수 없어요.</p>
+    </article>
+
+    <!-- 4. 잠금 구간 -->
+    <div class="lock-intro anim" style="--d:4">
+      <p class="res-kicker">여기서부터 잠금</p>
+      <h2>여덟 글자 전체를 읽어야<br>열리는 2027의 지도</h2>
+      <p>내 일간(日干)과 나머지 일곱 글자, 그리고 2027년의 월운(月運)까지 겹쳐서 풀어요.</p>
+    </div>
+
+    <article class="lockcard anim" style="--d:5">
+      <div class="lock-head">
+        <span class="lock-ico" aria-hidden="true">🔒</span>
+        <h3>1~12월 월별 흐름 &amp; 힘 뺄 달 / 채울 달 지도</h3>
+        <span class="lock-chip">잠금</span>
+      </div>
+      <div class="blur-body" aria-hidden="true">
+        <div class="months">
+          <div class="month">1월<i></i></div><div class="month alt">2월<i></i></div><div class="month">3월<i></i></div>
+          <div class="month alt">4월<i></i></div><div class="month">5월<i></i></div><div class="month alt">6월<i></i></div>
+          <div class="month alt">7월<i></i></div><div class="month">8월<i></i></div><div class="month alt">9월<i></i></div>
+          <div class="month">10월<i></i></div><div class="month alt">11월<i></i></div><div class="month">12월<i></i></div>
+        </div>
+        <p>힘을 빼야 할 달과 힘을 채워야 할 달을 표시하고, 그 달에 해두면 좋은 일을 함께 적어두었어요.</p>
+      </div>
+      <p class="lock-foot">전체 풀이에서 열려요</p>
+    </article>
+
+    <article class="lockcard anim" style="--d:6">
+      <div class="lock-head">
+        <span class="lock-ico" aria-hidden="true">🔒</span>
+        <h3>재물운 — 돈이 새는 시기와 들어오는 타이밍</h3>
+        <span class="lock-chip">잠금</span>
+      </div>
+      <div class="blur-body" aria-hidden="true">
+        <p>들어오는 달과 새는 달을 구분해서, 지출을 막아야 할 시기와 기회를 잡을 시기를 짚어드려요.</p>
+        <p>계약·이체·큰 지출을 미뤄두면 좋은 달은 따로 표시되어 있어요.</p>
+      </div>
+      <p class="lock-foot">전체 풀이에서 열려요</p>
+    </article>
+
+    <article class="lockcard anim" style="--d:7">
+      <div class="lock-head">
+        <span class="lock-ico" aria-hidden="true">🔒</span>
+        <h3>일·관계·귀인 — 올해 붙잡을 사람과 피할 갈등</h3>
+        <span class="lock-chip">잠금</span>
+      </div>
+      <div class="blur-body" aria-hidden="true">
+        <p>2027년에 붙잡을 사람, 거리를 둘 사람, 그리고 나를 끌어줄 귀인(貴人)의 결을 풀어드려요.</p>
+        <p>일에서 전환점이 오는 달과, 말 한마디를 조심해야 할 자리도 함께 담았어요.</p>
+      </div>
+      <p class="lock-foot">전체 풀이에서 열려요</p>
+    </article>
+
+    <article class="lockcard anim" style="--d:8">
+      <div class="lock-head">
+        <span class="lock-ico" aria-hidden="true">🔒</span>
+        <h3>정미년 나만의 맞춤 개운 행동 가이드</h3>
+        <span class="lock-chip">잠금</span>
+      </div>
+      <div class="blur-body" aria-hidden="true">
+        <p>내 일간(日干)에 맞춘 행동·색·자리·방향·습관 같은 개운(開運) 행동을 한 장으로 정리했어요.</p>
+        <p>2027년에 하나만 바꾼다면 무엇부터 바꾸면 좋은지도 적어두었어요.</p>
+      </div>
+      <p class="lock-foot">전체 풀이에서 열려요</p>
+    </article>
+
+    <!-- 5. CTA -->
+    <div class="cta-wrap anim" style="--d:9">
+      <a class="cta" id="ctaLink" href="https://docs.google.com/forms/d/e/1FAIpQLSd_EMctcXj74_8q1drUCSPJTk1CLUEED2ZilfOsV-GonKuiEw/viewform" target="_blank" rel="noopener noreferrer">내 2027 전체 풀이 이어서 보기 <span class="arrow" aria-hidden="true">→</span></a>
+      <p class="cta-meta">여덟 글자 전체 풀이<i>·</i>50쪽 리포트<i>·</i>이메일 발송</p>
+      <p class="cta-note">버튼을 누르면 주문폼이 열려요. 태어난 날과 시간까지 여덟 글자를 모두 읽은 2027 신년운세 리포트를 이메일로 보내드려요.</p>
+      <button class="btn-ghost" id="resetBtn" type="button">다른 생년으로 다시 보기</button>
+    </div>
+
+    <p class="disclaimer">사주풀이는 전통 명리학 기반의 참고용 콘텐츠이며 중요한 결정의 근거로 삼을 수 없습니다.</p>
+    <p class="foot"><b>달빛도령 사주</b> · @dalbit.saju.official</p>
+  </section>
+
+  <noscript>
+    <p class="disclaimer">이 페이지는 자바스크립트를 켜야 생년에 맞는 미리보기가 열려요.</p>
+  </noscript>
+
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  var ORDER = document.getElementById('birthForm');
+  var yearInput = document.getElementById('birthYear');
+  var nickInput = document.getElementById('nickname');
+  var ipchun = document.getElementById('beforeIpchun');
+  var live = document.getElementById('zodiacLive');
+  var errorBox = document.getElementById('formError');
+  var intro = document.getElementById('intro');
+  var result = document.getElementById('result');
+
+  var elTitle = document.getElementById('resTitle');
+  var elPillYear = document.getElementById('pillYear');
+  var elPillRel = document.getElementById('pillRel');
+  var elLine = document.getElementById('fortuneLine');
+  var elDesc = document.getElementById('fortuneDesc');
+  var elKw = document.getElementById('kwList');
+
+  /* 지지 순서: 0=子(쥐) … 7=未(양) … 11=亥(돼지) */
+  var ZODIAC = [
+    {
+      animal:'쥐띠', branch:'子', branchKo:'자',
+      rel:'자미해(子未害)', relShort:'害(해) · 엇갈림',
+      line:'자미해(子未害) — 마음이 엇갈리기 쉬운 해, 말을 아끼면 관계가 편해져요.',
+      desc:'2027 정미(丁未)년의 양(未)은 쥐(子)와 서로 엇갈리는 해(害) 자리예요. 가까운 사람에게서 서운함이 올라오기 쉬우니, 감정이 식기 전에 짧게라도 물어보는 편이 좋아요. 흔들림은 멀어지라는 신호가 아니라, 관계의 거리를 다시 재는 자리예요.',
+      kw:[
+        ['짧은 말','서운함은 쌓기 전에 한 줄로'],
+        ['거리 조절','가까움보다 편안함'],
+        ['몸의 리듬','잠과 식사 시간 먼저 챙기기']
+      ]
+    },
+    {
+      animal:'소띠', branch:'丑', branchKo:'축',
+      rel:'축미충(丑未沖)', relShort:'沖(충) · 정면 충돌',
+      line:'축미충(丑未沖) — 정면으로 부딪히는 자리지만, 그만큼 자리를 옮기는 힘이 큰 해예요.',
+      desc:'양(未)과 소(丑)는 정반대로 마주 보는 충(沖)의 자리예요. 익숙한 틀이 흔들리고 바꿔야 할 일이 눈에 띄어요. 충은 나쁜 자리가 아니라 정리하고 옮기는 힘이라, 큰 결정은 하루만 두고 숙성시키면 오히려 좋은 쪽으로 움직여요.',
+      kw:[
+        ['자리 이동','익숙함을 하나 내려놓기'],
+        ['하루 숙성','큰 결정은 하루 뒤에'],
+        ['정리의 힘','새로 벌이기보다 정리']
+      ]
+    },
+    {
+      animal:'호랑이띠', branch:'寅', branchKo:'인',
+      rel:'충합 없음 · 木(목)의 갈무리', relShort:'충합 없음 · 木(목)',
+      line:'인(寅)과 미(未)는 부딪히지도 붙지도 않는, 목(木)이 한 번 갈무리되는 자리예요.',
+      desc:'호랑이(寅木)는 2027년의 양(未)과 직접 충(沖)하거나 합(合)하지 않아요. 대신 未는 목(木)이 갈무리되는 자리라, 밖으로 뻗기보다 안으로 다듬기 좋은 해예요. 남들 소동에 휩쓸리지 않고 내 속도를 지키면 조용히 자리 잡아요.',
+      kw:[
+        ['속도 유지','남의 속도에 맞추지 않기'],
+        ['안쪽 다듬기','하던 일을 한 번 정리'],
+        ['조용한 준비','드러내기보다 준비하기']
+      ]
+    },
+    {
+      animal:'토끼띠', branch:'卯', branchKo:'묘',
+      rel:'묘미반합(卯未半合) · 해묘미삼합(亥卯未三合)', relShort:'半合(반합) · 三合(삼합)',
+      line:'묘미반합(卯未半合) — 양(未)이 토끼(卯) 편에 서는, 힘을 실어주는 사람이 나타나는 해예요.',
+      desc:'토끼(卯木)와 양(未)은 돼지(亥)까지 모이면 해묘미삼합(亥卯未三合) 목국(木局)을 이루는 사이예요. 같은 방향을 보는 사람, 나를 당겨주는 인연이 붙기 좋은 자리예요. 다만 함께 가는 만큼 내 몫을 먼저 정해 두면 더 편해요.',
+      kw:[
+        ['같은 방향','한 방향을 보는 사람'],
+        ['당겨주는 사람','나를 끌어주는 인연'],
+        ['내 몫 정하기','함께 가기 전에 몫부터']
+      ]
+    },
+    {
+      animal:'용띠', branch:'辰', branchKo:'진',
+      rel:'충합 없음 · 土(토)끼리', relShort:'충합 없음 · 土(토)',
+      line:'진(辰)과 미(未)는 흙(土)끼리 만나는 해, 겉은 잔잔하고 속은 정리로 바빠요.',
+      desc:'용(辰土)과 양(未土)은 부딪히거나 붙지 않고 나란히 걷는 자리예요. 큰 소동은 없지만 안으로는 쌓여 있던 일을 정리할 일이 생겨요. 흙은 차곡차곡 쌓이는 기운이니, 눈에 안 보여도 기초를 다지기 좋은 해예요.',
+      kw:[
+        ['차곡차곡','쌓이는 기운을 믿기'],
+        ['기초 다지기','보이지 않는 토대'],
+        ['안쪽 정리','집·기록·돈을 한 번 정리']
+      ]
+    },
+    {
+      animal:'뱀띠', branch:'巳', branchKo:'사',
+      rel:'사오미방합(巳午未方合)', relShort:'方合(방합) · 여름 기운',
+      line:'사오미방합(巳午未方合) — 뱀(巳)·말(午)·양(未)이 한 방향으로 모이는 여름 기운의 해예요.',
+      desc:'뱀(巳火)은 말(午)과 양(未)과 함께 사오미방합(巳午未方合)을 이루어요. 각자 다른 소리가 아니라 같은 계절의 기운으로 뭉치는 자리라, 흐름을 타면 일이 생각보다 매끄럽게 굴러가요. 열이 오르는 기운이니 속도보다 온도를 잘 챙기세요.',
+      kw:[
+        ['흐름 타기','온 흐름을 얹어 가기'],
+        ['한 방향','같은 계절처럼 뭉치기'],
+        ['온도 조절','속도보다 열을 식히기']
+      ]
+    },
+    {
+      animal:'말띠', branch:'午', branchKo:'오',
+      rel:'오미육합(午未六合)', relShort:'六合(육합) · 서로 붙음',
+      line:'오미육합(午未六合) — 2027년이 말(午)의 편으로 기우는, 인연이 붙는 해예요.',
+      desc:'말(午)과 양(未)은 육합(六合)으로 서로 끌어당기는 사이예요. 사람이 붙고 일이 이어지기 좋은 자리라, 먼저 손 내밀면 뜻밖의 인연이 돌아와요. 다만 합은 서로 묶이는 기운이니, 내 페이스를 지키는 것도 함께 챙기세요.',
+      kw:[
+        ['붙는 인연','사람이 이어지는 자리'],
+        ['먼저 손 내밀기','한 번 먼저 인사하기'],
+        ['내 페이스','묶여도 내 속도 지키기']
+      ]
+    },
+    {
+      animal:'양띠', branch:'未', branchKo:'미',
+      rel:'본인 띠 · 未(미)의 해', relShort:'본인 띠 · 제자리',
+      line:'2027 정미(丁未)년은 양(未)띠 본인의 해 — 제자리에서 나를 다시 세우는 해예요.',
+      desc:'양(未)띠에게 2027년은 자기 띠가 겹치는 해예요. 남의 속도에 맞추기보다 내 리듬을 먼저 세우기 좋은 자리예요. 결정이 잦아질 수 있으니, 하나를 고르면 다음 하나는 잠시 두고 가는 편이 좋아요.',
+      kw:[
+        ['제자리 세우기','나의 자리를 다시 확인'],
+        ['내 리듬','남보다 내 속도를 먼저'],
+        ['하나씩 고르기','고르면 다음은 잠시 두기']
+      ]
+    },
+    {
+      animal:'원숭이띠', branch:'申', branchKo:'신',
+      rel:'충합 없음 · 토생금(土生金)', relShort:'충합 없음 · 土生金(토생금)',
+      line:'신(申)과 미(未)는 흙이 쇠(金)를 도와주는 토생금(土生金) 자리 — 뒤에서 밀어주는 해예요.',
+      desc:'원숭이(申金)는 양(未土)과 부딪히지 않고, 흙이 쇠를 낳는 토생금(土生金)으로 기운을 받아요. 겉으로 드러나지 않아도 뒤에서 도와주는 사람과 환경이 있어요. 큰 모험보다 하던 일을 완성해 정리하기 좋은 해예요.',
+      kw:[
+        ['뒤에서 돕는 기운','보이지 않는 도움'],
+        ['완성','하던 일을 끝까지'],
+        ['차분한 마무리','서두르지 않고 정리']
+      ]
+    },
+    {
+      animal:'닭띠', branch:'酉', branchKo:'유',
+      rel:'충합 없음 · 토생금(土生金)', relShort:'충합 없음 · 土生金(토생금)',
+      line:'유(酉)와 미(未)도 토생금(土生金) — 닭(酉)의 결실을 다듬기 좋은 자리예요.',
+      desc:'닭(酉金)은 양(未土)과 부딪히지 않고, 흙이 쇠를 도와주는 기운을 받아요. 그동안 만들어 온 것을 손보고 다듬으면 내 것으로 굳어지는 해예요. 말이 앞서지 않도록 한 번 더 확인하는 습관만 챙기세요.',
+      kw:[
+        ['다듬기','만들어 온 것 손보기'],
+        ['결실 굳히기','내 것으로 굳어지는 해'],
+        ['한 번 더 확인','말보다 확인 먼저']
+      ]
+    },
+    {
+      animal:'개띠', branch:'戌', branchKo:'술',
+      rel:'술미형(戌未刑)', relShort:'刑(형) · 부대낌',
+      line:'술미형(戌未刑) — 부대끼며 서로를 알아가는 자리, 옥신각신을 줄이면 편해져요.',
+      desc:'개(戌土)와 양(未土)은 흙끼리 부대끼는 형(刑)의 자리예요. 가까운 사이일수록 사소한 일로 옥신각신하기 쉬워요. 형은 나쁜 자리가 아니라 서로의 선을 확인하는 과정이라, 규칙을 미리 말해 두면 오히려 단단해져요.',
+      kw:[
+        ['선 긋기','미리 말해 두는 경계'],
+        ['짧은 확인','옥신각신은 짧게 끝내기'],
+        ['규칙 정하기','가까운 사이일수록 규칙']
+      ]
+    },
+    {
+      animal:'돼지띠', branch:'亥', branchKo:'해',
+      rel:'해미반합(亥未半合) · 해묘미삼합(亥卯未三合)', relShort:'半合(반합) · 三合(삼합)',
+      line:'해미반합(亥未半合) — 물이 나무를 기르는 삼합의 자리, 내 편이 되어주는 사람이 붙는 해예요.',
+      desc:'돼지(亥水)와 양(未)은 토끼(卯)까지 모이면 해묘미삼합(亥卯未三合) 목국(木局)을 이루는 사이예요. 물이 나무를 기르듯 나를 키워주는 사람과 일이 붙기 좋아요. 베푸는 만큼 돌아오니, 먼저 챙겨주는 마음이 좋은 씨앗이 돼요.',
+      kw:[
+        ['내 편','나를 키워주는 사람'],
+        ['먼저 챙기기','베푸는 만큼 돌아오기'],
+        ['키워주는 인연','물이 나무를 기르듯']
+      ]
+    }
+  ];
+
+  function branchIndex(year){
+    return ((year - 4) % 12 + 12) % 12;
+  }
+
+  function readYear(){
+    var raw = (yearInput.value || '').replace(/[^0-9]/g, '');
+    return raw.length === 4 ? parseInt(raw, 10) : NaN;
+  }
+
+  function effectiveYear(y){
+    return ipchun.checked ? y - 1 : y;
+  }
+
+  function refreshLive(){
+    var y = readYear();
+    if (isNaN(y)) {
+      live.innerHTML = '<span class="dot" aria-hidden="true"></span><span>출생연도를 넣으면 띠가 자동으로 계산돼요.</span>';
+      return;
+    }
+    var zy = effectiveYear(y);
+    var z = ZODIAC[branchIndex(zy)];
+    live.innerHTML = '';
+    var dot = document.createElement('span');
+    dot.className = 'dot'; dot.setAttribute('aria-hidden', 'true');
+    live.appendChild(dot);
+    var txt = document.createElement('span');
+    var b1 = document.createElement('b'); b1.textContent = zy + '년생';
+    var b2 = document.createElement('b'); b2.textContent = z.animal + '(' + z.branch + ')';
+    txt.appendChild(b1); txt.appendChild(document.createTextNode(' · '));
+    txt.appendChild(b2); txt.appendChild(document.createTextNode(' · ' + z.relShort));
+    live.appendChild(txt);
+  }
+
+  function setText(node, text){ node.textContent = text; }
+
+  function render(z, year, name){
+    var displayYear = effectiveYear(year);
+    var title;
+    if (name) {
+      title = name + '님의 2027, ';
+    } else {
+      title = '2027년, ';
+    }
+    elTitle.textContent = '';
+    elTitle.appendChild(document.createTextNode(title));
+    var em = document.createElement('em');
+    em.textContent = '양(未)의 해에 서는 자리';
+    elTitle.appendChild(em);
+
+    setText(elPillYear, year + '년생' + (ipchun.checked ? ' (입춘 전 → ' + displayYear + '년)' : '') + ' · ' + z.animal + '(' + z.branch + ')');
+    setText(elPillRel, z.rel);
+
+    /* 한 줄 총운: 앞부분(관계 이름)은 금빛으로 */
+    elLine.textContent = '';
+    var idx = z.line.indexOf(' — ');
+    if (idx > -1) {
+      var b = document.createElement('b');
+      b.textContent = z.line.slice(0, idx);
+      elLine.appendChild(b);
+      elLine.appendChild(document.createTextNode(z.line.slice(idx)));
+    } else {
+      elLine.textContent = z.line;
+    }
+    setText(elDesc, z.desc);
+
+    elKw.textContent = '';
+    z.kw.forEach(function(k, i){
+      var li = document.createElement('li');
+      li.className = 'kw-item';
+      var no = document.createElement('span');
+      no.className = 'kw-no';
+      no.textContent = '0' + (i + 1);
+      var body = document.createElement('div');
+      body.className = 'kw-body';
+      var strong = document.createElement('strong');
+      strong.textContent = k[0];
+      var span = document.createElement('span');
+      span.textContent = k[1];
+      body.appendChild(strong); body.appendChild(span);
+      li.appendChild(no); li.appendChild(body);
+      elKw.appendChild(li);
+    });
+  }
+
+  function showError(msg){
+    errorBox.textContent = msg;
+    errorBox.hidden = false;
+  }
+  function clearError(){
+    errorBox.hidden = true;
+    errorBox.textContent = '';
+  }
+
+  yearInput.addEventListener('input', function(){
+    this.value = (this.value || '').replace(/[^0-9]/g, '').slice(0, 4);
+    clearError();
+    refreshLive();
+  });
+  ipchun.addEventListener('change', refreshLive);
+
+  ORDER.addEventListener('submit', function(e){
+    e.preventDefault();
+    var y = readYear();
+    if (isNaN(y)) {
+      showError('출생연도를 네 자리로 넣어 주세요. (예: 1990)');
+      yearInput.focus();
+      return;
+    }
+    if (y < 1924 || y > 2016) {
+      showError('1924년~2016년 사이의 출생연도를 넣어 주세요.');
+      yearInput.focus();
+      return;
+    }
+    var zy = effectiveYear(y);
+    var z = ZODIAC[branchIndex(zy)];
+    var name = (nickInput.value || '').replace(/[<>]/g, '').trim().slice(0, 12);
+    render(z, y, name);
+
+    intro.hidden = true;
+    result.hidden = false;
+    window.scrollTo({ top: 0, behavior: 'auto' });
+    result.setAttribute('tabindex', '-1');
+    result.focus({ preventScroll: true });
+  });
+
+  document.getElementById('resetBtn').addEventListener('click', function(){
+    result.hidden = true;
+    intro.hidden = false;
+    window.scrollTo({ top: 0, behavior: 'auto' });
+    yearInput.focus();
+  });
+
+  refreshLive();
+})();
+</script>
+</body>
+</html>
